@@ -28,5 +28,7 @@ Install the required library:
 
 ```bash
 pip install pillow
+pip install -r requirements.txt
+python convertbladylab.py
 
 
