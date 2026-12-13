@@ -28,6 +28,8 @@ Install the required library:
 
 ```bash
 pip install pillow
+```
+
 Install the required dependencies:
 
 ```bash
