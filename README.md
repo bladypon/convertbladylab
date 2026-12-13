@@ -42,5 +42,8 @@ Run the application:
 python convertbladylab.py
 ```
 
+## Licencja
+Projekt udostępniany na licencji MIT.
+
 
 
