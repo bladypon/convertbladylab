@@ -16,6 +16,8 @@ A lightweight desktop GUI utility written in Python with `tkinter` and `Pillow` 
 - **Non-blocking batch processing:** Runs conversions in a background thread with a progress bar and live log output.
 - **HiDPI awareness:** Enables per-process DPI awareness on Windows so UI text and controls render sharply.
 
+- <img width="612" height="731" alt="pic2" src="https://github.com/user-attachments/assets/354f4865-2282-47f0-a555-9fa3be2a625d" />
+
 ## Requirements
 
 - **OS:** Windows 11 (or Windows with `tkinter` / `ttk` support)
@@ -27,9 +29,7 @@ Install the required library:
 ```bash
 pip install pillow
 
-##
 
-<img width="612" height="731" alt="pic2" src="https://github.com/user-attachments/assets/354f4865-2282-47f0-a555-9fa3be2a625d" />
 
 
 
