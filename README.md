@@ -26,3 +26,10 @@ Install the required library:
 
 ```bash
 pip install pillow
+
+##
+
+<img width="612" height="731" alt="pic2" src="https://github.com/user-attachments/assets/354f4865-2282-47f0-a555-9fa3be2a625d" />
+
+
+
